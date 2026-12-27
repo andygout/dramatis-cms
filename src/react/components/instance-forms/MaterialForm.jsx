@@ -55,7 +55,7 @@ const MaterialForm = (props) => {
 		differentiator,
 		subtitle,
 		format,
-		year,
+		year: year === '' ? '' : Number(year),
 		originalVersionMaterial,
 		writingCredits,
 		subMaterials,
