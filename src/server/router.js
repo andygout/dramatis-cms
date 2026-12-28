@@ -43,6 +43,7 @@ router.use(async (request, response, next) => {
 					<link rel="stylesheet" href="/stylesheets/navigation.css" />
 					<link rel="stylesheet" href="/stylesheets/notification.css" />
 					<link rel="stylesheet" href="/stylesheets/page.css" />
+					<link rel="stylesheet" href="/stylesheets/preformatted-text.css" />
 					<link rel="stylesheet" href="/stylesheets/text.css" />
 
 					<link rel="stylesheet" href="/stylesheets/scss-imports.css" />
